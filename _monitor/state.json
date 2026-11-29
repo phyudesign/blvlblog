@@ -494,6 +494,15 @@
    "price": "",
    "img": "https://tshop.r10s.jp/book/cabinet/2575/2100014942575.jpg?downsize=130:*",
    "since": "11/29 11:38"
+  },
+  "rakuten:18537143": {
+   "shop": "rakuten",
+   "title": "ポケモンカードゲーム MEGA スターターセットex イーブイex",
+   "url": "https://books.rakuten.co.jp/rb/18537143/",
+   "status": "unknown",
+   "price": "",
+   "img": "https://tshop.r10s.jp/book/cabinet/2141/4521329462141.jpg?downsize=130:*",
+   "since": "11/29 19:58"
   }
  },
  "lines": {
@@ -887,6 +896,7 @@
   }
  },
  "anews": [
+  "6b694f5dadb8",
   "b8480828ede1",
   "6d5dcc7f08e3",
   "7e29e307d148",

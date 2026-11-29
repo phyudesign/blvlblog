@@ -533,6 +533,39 @@
  },
  "events": [
   {
+   "at": "11/30 07:49",
+   "ts": "2026-11-30 07:49:43",
+   "shop_kr": "게오(GEO)",
+   "title": "파동시커·30th CELEBRATION 카드 세트 WEB 추첨 (11/30 11:00~12/3 17:59)",
+   "status": "new",
+   "url": "https://geo-online.co.jp/news/792",
+   "price": "",
+   "img": "",
+   "asin": ""
+  },
+  {
+   "at": "11/30 07:49",
+   "ts": "2026-11-30 07:49:43",
+   "shop_kr": "드래곤스타 통판",
+   "title": "파동시커 WEB 추첨 (11/29 22:00~12/2 23:59)",
+   "status": "new",
+   "url": "https://dorasuta.membercard.jp/lottery",
+   "price": "",
+   "img": "",
+   "asin": ""
+  },
+  {
+   "at": "11/30 07:49",
+   "ts": "2026-11-30 07:49:43",
+   "shop_kr": "옐로서브마린 각 점",
+   "title": "파동시커·무니키스제로 매장 QR 추첨 (11/29 10:00~12/2 20:00)",
+   "status": "new",
+   "url": "https://x.com/YS_INFO/",
+   "price": "",
+   "img": "",
+   "asin": ""
+  },
+  {
    "at": "11/28 07:55",
    "ts": "2026-11-28 07:55:38",
    "shop_kr": "포켓몬센터 온라인",

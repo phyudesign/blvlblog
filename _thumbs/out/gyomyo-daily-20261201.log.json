@@ -1,0 +1,27 @@
+{
+ "model": "gpt-image-2",
+ "prompt": "Gyomyo POSE: wearing a tiny delivery cap, sitting inside an open cardboard box with only the upper body sticking out, both paws hugging a stack of small parcels to its chest while peeking over them, one ear bent, tail poking out of the side of the box. A small messy pile of navy blue card backs with a yellow paw print and stars near Gyomyo. Title line 1 black, line 2 red.",
+ "refs": [
+  "_character/gyomyo/front.png",
+  "_character/gyomyo/turnaround.png",
+  "_character/style/magazine-1.png"
+ ],
+ "outputs": [
+  "_thumbs/out/gyomyo-daily-20261201-1.png"
+ ],
+ "usage": {
+  "input_tokens": 3508,
+  "input_tokens_details": {
+   "image_tokens": 2816,
+   "text_tokens": 692
+  },
+  "output_tokens": 7024,
+  "output_tokens_details": {
+   "image_tokens": 7024,
+   "text_tokens": 0
+  },
+  "total_tokens": 10532
+ },
+ "est_cost_usd": 0.2367,
+ "created": "2026-11-30 22:53:48"
+}

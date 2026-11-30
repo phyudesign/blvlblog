@@ -1,0 +1,19 @@
+{
+ "character": "gyomyo",
+ "mode": "concept",
+ "concept": "a crayon DELIVERY SHIPPING LABEL (택배 송장) design: a big kraft-brown cardboard box surface filling the background with packing tape strips, a large white shipping waybill sticker with ruled boxes, a barcode, a red 'FRAGILE' stamp and a small truck doodle, little arrows and 'THIS SIDE UP' marks",
+ "badge": "12월 재판매",
+ "title": "추첨 우르르 도착",
+ "title2": "야마다·게오·빅카메라 이번 주",
+ "eyes": "excited sparkling eyes",
+ "style_refs": [
+  "_character/style/magazine-1.png"
+ ],
+ "prompt": "Gyomyo POSE: wearing a tiny delivery cap, sitting inside an open cardboard box with only the upper body sticking out, both paws hugging a stack of small parcels to its chest while peeking over them, one ear bent, tail poking out of the side of the box. A small messy pile of navy blue card backs with a yellow paw print and stars near Gyomyo. Title line 1 black, line 2 red.",
+ "n": 1,
+ "quality": "high",
+ "regenerate": false,
+ "tpos": "in the upper-left area, left-aligned, taking about 68% of the width",
+ "cpos": "in the bottom-right corner, small",
+ "empty": "the middle and left of the lower half of the image (from 48% to 100% height)"
+}

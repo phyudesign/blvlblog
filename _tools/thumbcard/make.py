@@ -24,7 +24,7 @@ bgcss = (f"url('{u(cfg['bgimg'])}') center/cover no-repeat" if cfg.get("bgimg")
          else f"radial-gradient(circle at 50% 72%,{cfg.get('bg','#3aa0ff')} 0%,{cfg.get('bg2','#0d5fd6')} 78%)")
 head = "" if cfg.get("bgimg") else f'<div class="head"><div class="kick">{cfg.get("kicker","<b>blvl.</b> TCG 정보통")}</div>{title}</div>'
 dots = "" if cfg.get("bgimg") else "dots"
-page = f"""<html><head><style>
+page = f"""<html><head><meta charset="utf-8"><style>
 *{{margin:0;box-sizing:border-box}}
 body{{width:1024px;height:1024px;overflow:hidden;font-family:"Noto Sans CJK KR",sans-serif;position:relative;
  background:{bgcss}}}

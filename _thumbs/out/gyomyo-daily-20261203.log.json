@@ -1,0 +1,27 @@
+{
+ "model": "gpt-image-2",
+ "prompt": "Gyomyo POSE: sprinting toward the finish line with a red runner headband, one paw holding up a big round stopwatch, the other paw swinging, tiny legs in mid-stride, ears blown back by the wind, small dust clouds behind. A small messy pile of navy blue card backs with a yellow paw print and stars near Gyomyo. Title line 1 black, line 2 red.",
+ "refs": [
+  "_character/gyomyo/front.png",
+  "_character/gyomyo/turnaround.png",
+  "_character/style/magazine-1.png"
+ ],
+ "outputs": [
+  "_thumbs/out/gyomyo-daily-20261203-1.png"
+ ],
+ "usage": {
+  "input_tokens": 3487,
+  "input_tokens_details": {
+   "image_tokens": 2816,
+   "text_tokens": 671
+  },
+  "output_tokens": 7024,
+  "output_tokens_details": {
+   "image_tokens": 7024,
+   "text_tokens": 0
+  },
+  "total_tokens": 10511
+ },
+ "est_cost_usd": 0.2366,
+ "created": "2026-12-02 22:59:42"
+}

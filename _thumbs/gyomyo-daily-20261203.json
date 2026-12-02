@@ -1,0 +1,19 @@
+{
+ "character": "gyomyo",
+ "mode": "concept",
+ "concept": "a crayon RACE FINISH LINE design: a black-and-white checkered finish banner stretched across the top area, a red finish tape, a running track with white lane lines and lane numbers across the lower half, a big stopwatch doodle, small speed lines and dust clouds",
+ "badge": "오늘 마감",
+ "title": "마감 레이스",
+ "title2": "오늘·이번 주 추첨 순서대로",
+ "eyes": "determined focused eyes with a little sweat drop",
+ "style_refs": [
+  "_character/style/magazine-1.png"
+ ],
+ "prompt": "Gyomyo POSE: sprinting toward the finish line with a red runner headband, one paw holding up a big round stopwatch, the other paw swinging, tiny legs in mid-stride, ears blown back by the wind, small dust clouds behind. A small messy pile of navy blue card backs with a yellow paw print and stars near Gyomyo. Title line 1 black, line 2 red.",
+ "n": 1,
+ "quality": "high",
+ "regenerate": false,
+ "tpos": "in the upper-left area, left-aligned, taking about 68% of the width",
+ "cpos": "in the bottom-right corner, small",
+ "empty": "the middle and left of the lower half of the image (from 48% to 100% height)"
+}

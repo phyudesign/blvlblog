@@ -533,6 +533,39 @@
  },
  "events": [
   {
+   "at": "12/04 07:58",
+   "ts": "2026-12-04 07:58:55",
+   "shop_kr": "DMM 통판",
+   "title": "원피스 OP-18 신의 지배·OP-17·EB-05·EB-03·ST-30 WEB 추첨 (12/2 15:00~12/8 15:00)",
+   "status": "new",
+   "url": "https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/onepiece-card-lottery-information-2026/blt0ca10ed60793880b",
+   "price": "",
+   "img": "",
+   "asin": ""
+  },
+  {
+   "at": "12/04 07:58",
+   "ts": "2026-12-04 07:58:55",
+   "shop_kr": "후타바도서 TSUTAYA 알티 후쿠야마점",
+   "title": "원피스 ST-37·ST-38 스타트 덱 매장 추첨 (12/4 10:00~12/6 21:00)",
+   "status": "new",
+   "url": "https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/onepiece-card-lottery-information-2026/blt0ca10ed60793880b",
+   "price": "",
+   "img": "",
+   "asin": ""
+  },
+  {
+   "at": "12/04 07:58",
+   "ts": "2026-12-04 07:58:55",
+   "shop_kr": "DMM 마이카",
+   "title": "파동시커 WEB 추첨 다음 회차 (마감 12/9 23:59)",
+   "status": "new",
+   "url": "https://cardchusen.com/pokeka",
+   "price": "",
+   "img": "",
+   "asin": ""
+  },
+  {
    "at": "12/03 08:01",
    "ts": "2026-12-03 08:01:04",
    "shop_kr": "드래곤스타 통판",

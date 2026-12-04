@@ -1,0 +1,27 @@
+{
+ "model": "gpt-image-2",
+ "prompt": "Gyomyo POSE: sitting on top of the calendar's spiral rings with legs dangling, leaning forward and drawing a big red crayon circle around one date with both paws holding an oversized red crayon, tongue sticking out in concentration, a tiny paper airplane letter tucked behind one ear. A small messy pile of navy blue card backs with a yellow paw print and stars near Gyomyo. Title line 1 black, line 2 red.",
+ "refs": [
+  "_character/gyomyo/front.png",
+  "_character/gyomyo/turnaround.png",
+  "_character/style/magazine-1.png"
+ ],
+ "outputs": [
+  "_thumbs/out/gyomyo-daily-20261205-1.png"
+ ],
+ "usage": {
+  "input_tokens": 3518,
+  "input_tokens_details": {
+   "image_tokens": 2816,
+   "text_tokens": 702
+  },
+  "output_tokens": 7024,
+  "output_tokens_details": {
+   "image_tokens": 7024,
+   "text_tokens": 0
+  },
+  "total_tokens": 10542
+ },
+ "est_cost_usd": 0.2368,
+ "created": "2026-12-04 22:59:12"
+}

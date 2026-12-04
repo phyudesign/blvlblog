@@ -1,0 +1,19 @@
+{
+ "character": "gyomyo",
+ "mode": "concept",
+ "concept": "a crayon DESK CALENDAR design: a big flip-style desk calendar standing on a wooden desk, spiral rings across the top, the open page shows a December month grid with a few dates circled in red crayon and small doodled stars, little sticky tabs on the side, a mug of pencils and a crumpled lottery slip on the desk",
+ "badge": "12월 둘째 주",
+ "title": "응모 달력",
+ "title2": "EB-06 첫 추첨 · 30주년 재판매 줄줄이",
+ "eyes": "focused eyes with a determined little frown",
+ "style_refs": [
+  "_character/style/magazine-1.png"
+ ],
+ "prompt": "Gyomyo POSE: sitting on top of the calendar's spiral rings with legs dangling, leaning forward and drawing a big red crayon circle around one date with both paws holding an oversized red crayon, tongue sticking out in concentration, a tiny paper airplane letter tucked behind one ear. A small messy pile of navy blue card backs with a yellow paw print and stars near Gyomyo. Title line 1 black, line 2 red.",
+ "n": 1,
+ "quality": "high",
+ "regenerate": false,
+ "tpos": "in the upper-left area, left-aligned, taking about 68% of the width",
+ "cpos": "in the bottom-right corner, small",
+ "empty": "the middle and left of the lower half of the image (from 48% to 100% height)"
+}

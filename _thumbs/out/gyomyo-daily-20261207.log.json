@@ -1,0 +1,27 @@
+{
+ "model": "gpt-image-2",
+ "prompt": "Gyomyo POSE: standing on a small wooden barrel, wearing a tiny plain tricorn pirate hat, one front paw raised high holding up a rolled parchment scroll like a trophy, the other paw on the hip, chest puffed out, a small gold number-one medal ribbon hanging on its chest. A small messy pile of navy blue card backs with a yellow paw print and stars near Gyomyo. Title line 1 black, line 2 red.",
+ "refs": [
+  "_character/gyomyo/front.png",
+  "_character/gyomyo/turnaround.png",
+  "_character/style/magazine-1.png"
+ ],
+ "outputs": [
+  "_thumbs/out/gyomyo-daily-20261207-1.png"
+ ],
+ "usage": {
+  "input_tokens": 3532,
+  "input_tokens_details": {
+   "image_tokens": 2816,
+   "text_tokens": 716
+  },
+  "output_tokens": 7024,
+  "output_tokens_details": {
+   "image_tokens": 7024,
+   "text_tokens": 0
+  },
+  "total_tokens": 10556
+ },
+ "est_cost_usd": 0.2368,
+ "created": "2026-12-06 23:00:36"
+}

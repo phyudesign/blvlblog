@@ -1,0 +1,19 @@
+{
+ "character": "gyomyo",
+ "mode": "concept",
+ "concept": "a crayon pirate WANTED POSTER design: a big weathered parchment poster nailed to a wooden ship wall, torn edges and a few nail heads, big stamped WANTED-style header area, an empty rectangular photo frame in the middle of the poster, a ranking ribbon with small numbers 1 to 12 doodled along the side, a rope coil and a small anchor doodle on the wall, warm sepia paper with crayon texture",
+ "badge": "WT100 TOP 12",
+ "title": "현상수배",
+ "title2": "1위 카드부터 오늘 13시 응모 시작",
+ "eyes": "proud sparkling eyes with a confident grin",
+ "style_refs": [
+  "_character/style/magazine-1.png"
+ ],
+ "prompt": "Gyomyo POSE: standing on a small wooden barrel, wearing a tiny plain tricorn pirate hat, one front paw raised high holding up a rolled parchment scroll like a trophy, the other paw on the hip, chest puffed out, a small gold number-one medal ribbon hanging on its chest. A small messy pile of navy blue card backs with a yellow paw print and stars near Gyomyo. Title line 1 black, line 2 red.",
+ "n": 1,
+ "quality": "high",
+ "regenerate": false,
+ "tpos": "in the upper-left area, left-aligned, taking about 68% of the width",
+ "cpos": "in the bottom-right corner, small",
+ "empty": "the middle and left of the lower half of the image (from 48% to 100% height)"
+}

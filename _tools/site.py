@@ -248,6 +248,7 @@ def open_window(title, now):
     r = re.search(D + r"\s*[~〜]\s*" + D, title)
     if r:
         st, en = dt(r[1], r[2], r[3], False), dt(r[4], r[5], r[6], True)
+        if en < st: en = en.replace(year=en.year + 1)   # 12/7~1/8 처럼 해를 넘기는 기간
         return st <= now <= en
     r = re.search(r"마감\s*" + D, title)
     if r: return now <= dt(r[1], r[2], r[3], True)

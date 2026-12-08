@@ -1,0 +1,19 @@
+{
+ "character": "gyomyo",
+ "mode": "concept",
+ "concept": "a crayon SUBWAY ROUTE MAP design: three thick colorful subway lines (red, green, yellow) crossing and curving across cream paper, round white station circles with tiny doodled shop icons (a shopping bag, a clothes hanger, a convenience store), one big transfer station marked with a star, a small train doodle on a line, a little ticket gate and a folded paper ticket in the corner, soft crayon texture, light sky blue background edges",
+ "badge": "LINE MAP",
+ "title": "추첨 노선도",
+ "title2": "시마무라 12/13 · 라쿠텐 12/11 출발",
+ "eyes": "focused determined eyes looking along the map, tongue slightly out",
+ "style_refs": [
+  "_character/style/magazine-1.png"
+ ],
+ "prompt": "Gyomyo POSE: wearing a tiny blue train conductor cap, standing on a station circle and pointing forward along a subway line with one front paw stretched out like a conductor, the other paw holding a small paper ticket up high, one hind leg lifted mid-step. A small messy pile of navy blue card backs with a yellow paw print and stars near Gyomyo. Title line 1 black, line 2 red.",
+ "n": 1,
+ "quality": "high",
+ "regenerate": false,
+ "tpos": "in the upper-left area, left-aligned, taking about 68% of the width",
+ "cpos": "in the bottom-right corner, small",
+ "empty": "the middle and left of the lower half of the image (from 48% to 100% height)"
+}

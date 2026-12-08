@@ -1,0 +1,27 @@
+{
+ "model": "gpt-image-2",
+ "prompt": "Gyomyo POSE: wearing a tiny blue train conductor cap, standing on a station circle and pointing forward along a subway line with one front paw stretched out like a conductor, the other paw holding a small paper ticket up high, one hind leg lifted mid-step. A small messy pile of navy blue card backs with a yellow paw print and stars near Gyomyo. Title line 1 black, line 2 red.",
+ "refs": [
+  "_character/gyomyo/front.png",
+  "_character/gyomyo/turnaround.png",
+  "_character/style/magazine-1.png"
+ ],
+ "outputs": [
+  "_thumbs/out/gyomyo-daily-20261209-1.png"
+ ],
+ "usage": {
+  "input_tokens": 3539,
+  "input_tokens_details": {
+   "image_tokens": 2816,
+   "text_tokens": 723
+  },
+  "output_tokens": 7024,
+  "output_tokens_details": {
+   "image_tokens": 7024,
+   "text_tokens": 0
+  },
+  "total_tokens": 10563
+ },
+ "est_cost_usd": 0.2369,
+ "created": "2026-12-08 22:52:17"
+}

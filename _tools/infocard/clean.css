@@ -7,9 +7,9 @@ h1{font-size:52px;font-weight:900;letter-spacing:-1.5px;margin:20px 0 8px;line-h
 .emo{position:absolute;right:60px;top:48px;width:128px;height:128px;object-fit:contain}
 .wrap{display:flex;gap:48px;margin-top:40px;align-items:center}
 .box{width:320px;flex:none;background:#f4f5f7;border-radius:20px;padding:22px}.box img{width:100%;display:block}
-.rows{flex:1;border-top:2px solid #16171b}
-.r{display:flex;gap:24px;padding:22px 4px;border-bottom:1px solid #e6e8ec;align-items:baseline}
+.rows{flex:1;display:flex;flex-direction:column;gap:12px}
+.r{display:flex;gap:24px;padding:20px 24px;background:#f4f5f7;border-radius:16px;align-items:baseline}
 .r .k{width:120px;flex:none;font-size:19px;color:#8a8f99;font-weight:600}
 .r .v{font-size:25px;font-weight:700;line-height:1.45}.r .v small{display:block;font-size:19px;font-weight:500;color:#6b7080;margin-top:2px}
 .hi{color:#e8590c}
-.foot{margin-top:40px;padding-top:18px;border-top:1px solid #e6e8ec;font-size:16px;color:#9aa0aa;display:flex;justify-content:space-between}
+.foot{margin-top:36px;font-size:16px;color:#9aa0aa;display:flex;justify-content:space-between}

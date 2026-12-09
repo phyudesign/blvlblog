@@ -769,3 +769,18 @@ html.mn-lock,html.mn-lock body{overflow:hidden}
 .buy-btn.amz .tag{background:#fff1e3;color:#c2410c}
 .buy-btn .go{color:#9aa0aa;font-size:18px}
 .buy-btn+.req-chip{margin:4px 0 16px}
+/* ===== 심플 스타일 전체 적용 (2026-12-09 슨생: 깔끔하게, 라인 없이) ===== */
+.entry-content h2,.entry-content h2.h-pk,.entry-content h2.h-op,.entry-content h2.h-key,.entry-content h2.h-sch{background:none;color:#16171b;border-radius:0;padding:0;margin:2.6em 0 .9em;font-size:25px;font-weight:800;letter-spacing:-.5px;line-height:1.35}
+.entry-content h3{background:none;border:0;border-radius:0;padding:0;margin:2em 0 .6em;font-size:20px;font-weight:800;letter-spacing:-.3px}
+@media(max-width:768px){.entry-content h2,.entry-content h2.h-pk,.entry-content h2.h-op,.entry-content h2.h-key,.entry-content h2.h-sch{font-size:21px;padding:0}.entry-content h3{font-size:18px;padding:0}}
+.entry-content table{border-collapse:separate;border-spacing:0;border-radius:12px;overflow:hidden;background:#f7f8fa}
+.entry-content td,.entry-content th{border:0;padding:11px 14px;text-align:left}
+.entry-content th{background:#eef0f3;font-weight:700;font-size:14px;color:#4b505c}
+.entry-content tbody tr:nth-child(even) td{background:#fff}
+.entry-content blockquote{border:0;background:#f7f8fa;border-radius:12px;font-style:normal;font-size:1em}
+.emo .bubble{background:#f4f5f7;border:0}.emo .bubble:before{border-right-color:#f4f5f7}
+.buy-box{border:0;background:#f7f8fa}
+.buy-btn,.buy-btn.amz{border:0;background:#f4f5f7}
+.buy-btn:hover,.buy-btn.amz:hover{border:0;background:#eceef2}
+.cgrid img{box-shadow:none}
+.inv-panel li{border-bottom:0}

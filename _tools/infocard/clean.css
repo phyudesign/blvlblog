@@ -9,6 +9,8 @@ h1{font-size:52px;font-weight:900;letter-spacing:-1.5px;margin:20px 0 8px;line-h
 .box{width:320px;flex:none;background:#f4f5f7;border-radius:20px;padding:22px}.box img{width:100%;display:block}
 .rows{flex:1;display:flex;flex-direction:column;gap:12px}
 .r{display:flex;gap:24px;padding:20px 24px;background:#f4f5f7;border-radius:16px;align-items:baseline}
+.r:nth-child(4n+1){background:#fff3c4}.r:nth-child(4n+2){background:#e3f3ff}.r:nth-child(4n+3){background:#fde4e1}.r:nth-child(4n+4){background:#e8f6ec}
+.r .k{color:#16171b!important;opacity:.55}
 .r .k{width:120px;flex:none;font-size:19px;color:#8a8f99;font-weight:600}
 .r .v{font-size:25px;font-weight:700;line-height:1.45}.r .v small{display:block;font-size:19px;font-weight:500;color:#6b7080;margin-top:2px}
 .hi{color:#e8590c}

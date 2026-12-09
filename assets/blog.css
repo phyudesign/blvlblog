@@ -769,19 +769,19 @@ html.mn-lock,html.mn-lock body{overflow:hidden}
 .buy-btn.amz .tag{background:#fff1e3;color:#c2410c}
 .buy-btn .go{color:#9aa0aa;font-size:18px}
 .buy-btn+.req-chip{margin:4px 0 16px}
-/* ===== 심플 스타일 전체 적용 (2026-12-09 슨생: 깔끔하게, 라인 없이) ===== */
-.entry-content h2,.entry-content h2.h-pk,.entry-content h2.h-op,.entry-content h2.h-key,.entry-content h2.h-sch{background:none;color:#16171b;border-radius:0;padding:0;margin:2.6em 0 .9em;font-size:25px;font-weight:800;letter-spacing:-.5px;line-height:1.35}
-.entry-content h3{background:none;border:0;border-radius:0;padding:0;margin:2em 0 .6em;font-size:20px;font-weight:800;letter-spacing:-.3px}
-@media(max-width:768px){.entry-content h2,.entry-content h2.h-pk,.entry-content h2.h-op,.entry-content h2.h-key,.entry-content h2.h-sch{font-size:21px;padding:0}.entry-content h3{font-size:18px;padding:0}}
+/* ===== 라인 없는 스타일 (2026-12-09 슨생: 색은 살리고 선만 빼기) ===== */
+.entry-content h3{--tc:#f1f2f5;background:var(--tc);border:0;border-radius:12px;padding:12px 18px}
+.entry-content h2.h-pk~h3{--tc:#fff3c4}.entry-content h2.h-op~h3{--tc:#fde4e1}.entry-content h2.h-key~h3{--tc:#efe8ff}.entry-content h2.h-sch~h3{--tc:#e3f3ff}
 .entry-content table{border-collapse:separate;border-spacing:0;border-radius:12px;overflow:hidden;background:#f7f8fa}
 .entry-content td,.entry-content th{border:0;padding:11px 14px;text-align:left}
-.entry-content th{background:#eef0f3;font-weight:700;font-size:14px;color:#4b505c}
+.entry-content th{background:#16171b;color:#fff;font-weight:700;font-size:14px}
 .entry-content tbody tr:nth-child(even) td{background:#fff}
 .entry-content blockquote{border:0;background:#f7f8fa;border-radius:12px;font-style:normal;font-size:1em}
-.emo .bubble{background:#f4f5f7;border:0}.emo .bubble:before{border-right-color:#f4f5f7}
-.buy-box{border:0;background:#f7f8fa}
-.buy-btn,.buy-btn.amz{border:0;background:#f4f5f7}
-.buy-btn:hover,.buy-btn.amz:hover{border:0;background:#eceef2}
+.emo .bubble{background:#fff3c4;border:0}.emo .bubble:before{border-right-color:#fff3c4}
+.buy-box{border:0;background:#fff8e6}
+.buy-btn{border:0;background:#f1f2f5;box-shadow:none}.buy-btn:hover{border:0;background:#e6e8ed;box-shadow:none}
+.buy-btn.amz{border:0;background:#131921;color:#fff!important;box-shadow:none}.buy-btn.amz:hover{background:#232f3e}
+.buy-btn.amz small{color:#ffbf66}.buy-btn.amz .tag{background:#ff9900;color:#16171b}.buy-btn.amz .go{color:#ff9900}
 .cgrid img{box-shadow:none}
 .inv-panel li{border-bottom:0}
 .req-btn{border:0;background:#f1f2f5;color:#3a3d46}.req-btn:hover{border:0;background:#e4e6eb}.req-btn[aria-pressed="true"]{background:#16a34a;color:#fff}

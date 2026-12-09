@@ -784,3 +784,4 @@ html.mn-lock,html.mn-lock body{overflow:hidden}
 .buy-btn:hover,.buy-btn.amz:hover{border:0;background:#eceef2}
 .cgrid img{box-shadow:none}
 .inv-panel li{border-bottom:0}
+.req-btn{border:0;background:#f1f2f5;color:#3a3d46}.req-btn:hover{border:0;background:#e4e6eb}.req-btn[aria-pressed="true"]{background:#16a34a;color:#fff}

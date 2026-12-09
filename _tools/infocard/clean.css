@@ -1,0 +1,15 @@
+/* 깔끔한 정보 카드 (2026-12-09 슨생: 깔끔하고 심플하게) */
+*{box-sizing:border-box;margin:0}
+body{width:1200px;font-family:"Noto Sans CJK KR",sans-serif;background:#fff;color:#16171b;padding:60px 68px;position:relative;overflow:hidden}
+.top{display:flex;align-items:center;gap:12px;font-size:20px;color:#8a8f99;font-weight:600}.top img{height:26px}
+h1{font-size:52px;font-weight:900;letter-spacing:-1.5px;margin:20px 0 8px;line-height:1.2}
+.sub{font-size:23px;color:#6b7080;font-weight:500}
+.emo{position:absolute;right:60px;top:48px;width:128px;height:128px;object-fit:contain}
+.wrap{display:flex;gap:48px;margin-top:40px;align-items:center}
+.box{width:320px;flex:none;background:#f4f5f7;border-radius:20px;padding:22px}.box img{width:100%;display:block}
+.rows{flex:1;border-top:2px solid #16171b}
+.r{display:flex;gap:24px;padding:22px 4px;border-bottom:1px solid #e6e8ec;align-items:baseline}
+.r .k{width:120px;flex:none;font-size:19px;color:#8a8f99;font-weight:600}
+.r .v{font-size:25px;font-weight:700;line-height:1.45}.r .v small{display:block;font-size:19px;font-weight:500;color:#6b7080;margin-top:2px}
+.hi{color:#e8590c}
+.foot{margin-top:40px;padding-top:18px;border-top:1px solid #e6e8ec;font-size:16px;color:#9aa0aa;display:flex;justify-content:space-between}

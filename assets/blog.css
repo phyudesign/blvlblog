@@ -761,3 +761,11 @@ html.mn-lock,html.mn-lock body{overflow:hidden}
 .entry-content p.line{margin:-2px 0 12px;font-size:15px;line-height:1.6}
 .way{display:inline-block;font-size:12px;font-weight:800;line-height:1.4;padding:3px 9px;border-radius:999px;margin-right:8px;vertical-align:1px;color:#fff;white-space:nowrap}
 .way.amz{background:#ff9900;color:#16171b}.way.lot{background:#2f6fed}.way.buy{background:#16a34a}.way.shop{background:#7c3aed}
+/* 구매·응모 버튼 심플 버전 (2026-12-09 슨생: 깔끔하고 심플하게) */
+.buy-btn,.buy-btn.amz{background:#fff;color:#16171b!important;border:1px solid #dfe2e8;box-shadow:none;border-radius:12px;padding:14px 18px;font-size:16px;transition:border-color .15s,background .15s}
+.buy-btn:hover,.buy-btn.amz:hover{transform:none;box-shadow:none;border-color:#16171b;background:#fafafb}
+.buy-btn small,.buy-btn.amz small{color:#8a8f99;font-weight:500;margin-top:2px}
+.buy-btn .tag{background:#f1f2f5;color:#3a3d46;font-weight:700}
+.buy-btn.amz .tag{background:#fff1e3;color:#c2410c}
+.buy-btn .go{color:#9aa0aa;font-size:18px}
+.buy-btn+.req-chip{margin:4px 0 16px}

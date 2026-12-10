@@ -1,0 +1,27 @@
+{
+ "model": "gpt-image-2",
+ "prompt": "Gyomyo POSE: wearing a short red headband with tails flying, in a crouched fighting-game stance on the seam between the two colored halves, one front paw thrust forward in a punch with a small impact burst at the paw, the other paw pulled back at the chest clutching a small paper lottery ticket, tail straight up like an exclamation mark. A small messy pile of navy blue card backs with a yellow paw print and stars near Gyomyo. Title line 1 black, line 2 red.",
+ "refs": [
+  "_character/gyomyo/front.png",
+  "_character/gyomyo/turnaround.png",
+  "_character/style/magazine-1.png"
+ ],
+ "outputs": [
+  "_thumbs/out/gyomyo-daily-20261211-1.png"
+ ],
+ "usage": {
+  "input_tokens": 3587,
+  "input_tokens_details": {
+   "image_tokens": 2816,
+   "text_tokens": 771
+  },
+  "output_tokens": 7024,
+  "output_tokens_details": {
+   "image_tokens": 7024,
+   "text_tokens": 0
+  },
+  "total_tokens": 10611
+ },
+ "est_cost_usd": 0.2371,
+ "created": "2026-12-10 22:51:06"
+}

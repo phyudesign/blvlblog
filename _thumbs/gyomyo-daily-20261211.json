@@ -1,0 +1,19 @@
+{
+ "character": "gyomyo",
+ "mode": "concept",
+ "concept": "a crayon retro FIGHTING GAME VERSUS SCREEN design: the background split diagonally into a hot red-orange left half and a deep ocean blue right half with crayon speed lines, two empty energy bars at the very top (one yellow, one green) with a small round timer '99' between them, a big jagged lightning-bolt 'VS' burst shape in the middle seam, scattered crayon sparkle stars and little impact bursts, a tiny pixel-style arcade coin and a small paper lottery ticket doodled in a corner, soft crayon texture on cream paper edges",
+ "badge": "ROUND 1",
+ "title": "포켓몬 VS 원피스",
+ "title2": "라쿠텐 북스 12/11 10시 동시 추첨",
+ "eyes": "fierce excited eyes with a tiny sparkle, mouth open in a battle shout",
+ "style_refs": [
+  "_character/style/magazine-1.png"
+ ],
+ "prompt": "Gyomyo POSE: wearing a short red headband with tails flying, in a crouched fighting-game stance on the seam between the two colored halves, one front paw thrust forward in a punch with a small impact burst at the paw, the other paw pulled back at the chest clutching a small paper lottery ticket, tail straight up like an exclamation mark. A small messy pile of navy blue card backs with a yellow paw print and stars near Gyomyo. Title line 1 black, line 2 red.",
+ "n": 1,
+ "quality": "high",
+ "regenerate": false,
+ "tpos": "in the upper-left area, left-aligned, taking about 68% of the width",
+ "cpos": "in the bottom-right corner, small",
+ "empty": "the middle and left of the lower half of the image (from 48% to 100% height)"
+}

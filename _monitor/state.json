@@ -533,6 +533,17 @@
  },
  "events": [
   {
+   "at": "12/11 11:22",
+   "ts": "2026-12-11 11:22:47",
+   "shop_kr": "원피스카드 공식숍 구마모토점",
+   "title": "프리미엄 카드 컬렉션 -구마모토현 스페셜- 추첨 접수 (12/11 10:00~12/15 23:59)",
+   "status": "new",
+   "url": "https://bandainamco-am.co.jp/official_shop/onepiece-cardgame/news/important/20261210.html",
+   "price": "2,200엔",
+   "img": "",
+   "asin": ""
+  },
+  {
    "at": "12/11 07:52",
    "ts": "2026-12-11 07:52:30",
    "shop_kr": "간기 하비숍",

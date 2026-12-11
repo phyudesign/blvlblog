@@ -34,6 +34,7 @@ PAGES = [  # 추첨·공지 페이지: 관련 '새 줄' 감지
     ("yellowsub", "옐로서브마린", "https://yellowsubmarine.co.jp/"),
     # 세븐넷 검색 결과는 진열 순서가 바뀔 때마다 옛 상품이 '새 줄'로 잡혀서 제외 (2026-11-01)
 ]
+LOCAL_SIDS = {"yellowsub"}   # 매장 추첨 위주 → 새 소식(전광판)에서 빼요 (일본 현지에서만 살 수 있는 곳, 슨생 2026-12-11)
 SHOP_KR = {"rakuten": "라쿠텐북스", "yodobashi": "요도바시", "torecaplaza55": "트레카플라자55", "yellowsub": "옐로서브마린", "7net_pk": "세븐넷", "7net_op": "세븐넷"}
 
 def get(url):
@@ -591,7 +592,7 @@ def main():
         # 2026-11-21: 애드센스 '자동 생성 콘텐츠' 문제로 속보를 블로그 글로 만들지 않아요.
         # 새 소식은 현황판(/stock/)·홈 전광판(state.events)·텔레그램으로만 알려요.
         events.insert(0, {"at": NOW.strftime("%m/%d %H:%M"), "ts": NOW.strftime("%Y-%m-%d %H:%M:%S"), "shop_kr": ev["shop_kr"], "title": ev["title"],
-                          "status": ev["status"], "url": ev.get("url", ""), "price": ev.get("price", ""), "img": ev.get("img", ""), "asin": ev.get("asin", "")})
+                          "status": ev["status"], "url": ev.get("url", ""), "price": ev.get("price", ""), "img": ev.get("img", ""), "asin": ev.get("asin", ""), **({"local": True} if ev.get("key", "").split(":")[0] in LOCAL_SIDS else {})})
         TG_QUEUE.append(f'🐱 blvl {"아마존 응모 소식" if ev["status"] == "invite" else "재고 소식"}\n{ev["shop_kr"]} · {STATUS_KR.get(ev["status"], "")}\n{kr(ev["title"])[:80]}\n{ev.get("price","")}\n{ev["url"]}\n현황판: https://blvlblog.com/stock/')
         print("EVENT", ev["shop_kr"], ev["status"], ev["title"][:60])
     if TG_QUEUE:

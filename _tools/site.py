@@ -270,6 +270,7 @@ def live_rows():
         except ValueError: continue
         if (now - t).total_seconds() > 48 * 3600: break
         if ev.get("status") in ("invite", "krnews") or not ev.get("url"): continue   # 아마존 응모·국내판은 아래 자기 줄로
+        if ev.get("local"): continue   # 일본 현지 매장·일본인만 살 수 있는 건 새 소식에서 빼요 (직구·배대지 되는 곳만, 슨생 2026-12-11)
         ok = open_window(ev.get("title", ""), now)
         if ok is False or (ok is None and ev.get("status") == "new" and not ev.get("open")): continue   # 시작 전·마감·일정 불명 추첨은 빼요
         name = kr(ev["title"])[:60]

@@ -1,0 +1,27 @@
+{
+ "model": "gpt-image-2",
+ "prompt": "Gyomyo POSE: sitting inside the opened mouth of the airmail envelope with only the upper body sticking out, holding an unfolded letter high above the head with both front paws and reading it upward with hopeful eyes, a small postage stamp stuck crookedly on one ear, tail curling out over the envelope edge. A small messy pile of navy blue card backs with a yellow paw print and stars near Gyomyo. Title line 1 black, line 2 red.",
+ "refs": [
+  "_character/gyomyo/front.png",
+  "_character/gyomyo/turnaround.png",
+  "_character/style/magazine-1.png"
+ ],
+ "outputs": [
+  "_thumbs/out/gyomyo-daily-20261215-1.png"
+ ],
+ "usage": {
+  "input_tokens": 3552,
+  "input_tokens_details": {
+   "image_tokens": 2816,
+   "text_tokens": 736
+  },
+  "output_tokens": 7024,
+  "output_tokens_details": {
+   "image_tokens": 7024,
+   "text_tokens": 0
+  },
+  "total_tokens": 10576
+ },
+ "est_cost_usd": 0.2369,
+ "created": "2026-12-14 23:04:14"
+}

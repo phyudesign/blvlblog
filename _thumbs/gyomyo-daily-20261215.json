@@ -1,0 +1,19 @@
+{
+ "character": "gyomyo",
+ "mode": "concept",
+ "concept": "a crayon AIRMAIL ENVELOPE design: the whole background is a big opened cream paper airmail envelope with red-and-blue diagonal striped borders, a large crayon postage stamp with a wavy edge in the upper-right showing a tiny star, a round grey postmark circle with wavy lines, a few small paper letters and folded notes fluttering out of the envelope, a tiny red heart seal, soft crayon texture on cream paper",
+ "badge": "AIR MAIL",
+ "title": "당첨 메일 기다리는 주",
+ "title2": "이온 12/15 11시 · 포켓몬센터 발표 12/16",
+ "eyes": "hopeful wide sparkling eyes looking up at the letter, mouth slightly open in anticipation",
+ "style_refs": [
+  "_character/style/magazine-1.png"
+ ],
+ "prompt": "Gyomyo POSE: sitting inside the opened mouth of the airmail envelope with only the upper body sticking out, holding an unfolded letter high above the head with both front paws and reading it upward with hopeful eyes, a small postage stamp stuck crookedly on one ear, tail curling out over the envelope edge. A small messy pile of navy blue card backs with a yellow paw print and stars near Gyomyo. Title line 1 black, line 2 red.",
+ "n": 1,
+ "quality": "high",
+ "regenerate": false,
+ "tpos": "in the upper-left area, left-aligned, taking about 68% of the width",
+ "cpos": "in the bottom-right corner, small",
+ "empty": "the middle and left of the lower half of the image (from 48% to 100% height)"
+}

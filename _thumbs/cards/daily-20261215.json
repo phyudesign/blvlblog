@@ -1,0 +1,14 @@
+{
+ "out": "wp-content/uploads/2026/12/blvl-tcg-daily-20261215-thumb.jpg",
+ "bgimg": "_thumbs/out/gyomyo-daily-20261215-1.png",
+ "ink_all": true,
+ "front": [[56, 50, 100, 100]],
+ "bgkey": [400, 600],
+ "tol": 70,
+ "stamp": {"text": "12월 15일", "x": 14, "y": 47, "r": -6},
+ "items": [
+  {"src": "assets/products/B0GXCRBL5J.webp", "x": 14, "y": 74, "h": 32, "r": -6, "z": 1},
+  {"src": "_thumbs/peek-src/blvl-pk-mg-gengar.jpg", "x": 30, "y": 70, "h": 36, "r": 4, "z": 2},
+  {"src": "assets/products/B0HB3JQ6P4.webp", "x": 46, "y": 80, "h": 30, "r": 8, "z": 3}
+ ]
+}

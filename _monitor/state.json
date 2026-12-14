@@ -551,6 +551,61 @@
  },
  "events": [
   {
+   "at": "12/15 08:04",
+   "ts": "2026-12-15 08:04:10",
+   "shop_kr": "이온 스타일 온라인",
+   "title": "30th CELEBRATION·스페셜 덱 세트 MEGA 추첨·이온 카드 결제 (12/15 11:00~12/16 23:59)",
+   "status": "new",
+   "url": "https://nyuka-now.com/archives/2459",
+   "price": "",
+   "img": "",
+   "asin": ""
+  },
+  {
+   "at": "12/15 08:04",
+   "ts": "2026-12-15 08:04:10",
+   "shop_kr": "이온 스타일 온라인",
+   "title": "원피스 OP-18 신의 지배 추첨·이온 카드 결제 (12/15 11:00~12/16 23:59)",
+   "status": "new",
+   "url": "https://nyuka-now.com/archives/97393",
+   "price": "",
+   "img": "",
+   "asin": ""
+  },
+  {
+   "at": "12/15 08:04",
+   "ts": "2026-12-15 08:04:10",
+   "shop_kr": "드래곤스타 통판",
+   "title": "30th CELEBRATION BOX 재판매 WEB 추첨 (12/14 22:00~12/16 23:59)",
+   "status": "new",
+   "url": "https://nyuka-now.com/archives/2459",
+   "price": "",
+   "img": "",
+   "asin": ""
+  },
+  {
+   "at": "12/15 08:04",
+   "ts": "2026-12-15 08:04:10",
+   "shop_kr": "드래곤스타 통판",
+   "title": "원피스 EB-05 히로인즈 에디션 vol.2 WEB 추첨 (12/13 22:00~12/15 23:59)",
+   "status": "new",
+   "url": "https://nyuka-now.com/archives/97393",
+   "price": "",
+   "img": "",
+   "asin": ""
+  },
+  {
+   "at": "12/15 08:04",
+   "ts": "2026-12-15 08:04:10",
+   "shop_kr": "프리미엄 반다이",
+   "title": "원피스 EB-05 히로인즈 에디션 vol.2 추첨·1인 1개 5,760엔 (12/14 12:00~12/20 23:00)",
+   "status": "new",
+   "url": "https://nyuka-now.com/archives/97393",
+   "price": "",
+   "img": "",
+   "asin": ""
+  },
+  {
    "at": "12/11 11:22",
    "ts": "2026-12-11 11:22:47",
    "shop_kr": "원피스카드 공식숍 구마모토점",

@@ -1,0 +1,50 @@
+{
+ "out": "wp-content/uploads/2026/12/blvl-tcg-daily-20261219-thumb.jpg",
+ "bgimg": "_thumbs/out/gyomyo-daily-20261219-1.png",
+ "ink_all": true,
+ "front": [
+  [
+   56,
+   50,
+   100,
+   100
+  ]
+ ],
+ "bgkey": [
+  400,
+  600
+ ],
+ "tol": 70,
+ "stamp": {
+  "text": "12월 19일",
+  "x": 14,
+  "y": 47,
+  "r": -6
+ },
+ "items": [
+  {
+   "src": "assets/products/B0HB3JQ6P4.webp",
+   "x": 14,
+   "y": 76,
+   "h": 30,
+   "r": -7,
+   "z": 1
+  },
+  {
+   "src": "assets/products/B0HMZ9WLVZ.webp",
+   "x": 31,
+   "y": 72,
+   "h": 38,
+   "r": 3,
+   "z": 3
+  },
+  {
+   "src": "assets/products/B0HFVPJF4Q.webp",
+   "x": 47,
+   "y": 80,
+   "h": 28,
+   "r": 8,
+   "z": 2
+  }
+ ]
+}

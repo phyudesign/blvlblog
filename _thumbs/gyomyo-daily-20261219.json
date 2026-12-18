@@ -1,0 +1,19 @@
+{
+ "character": "gyomyo",
+ "mode": "concept",
+ "concept": "a crayon OLD SEA CHART (nautical map) design: the whole background is a big aged parchment sea map with crayon blue waves, a large compass rose in the upper-right, dotted route lines between tiny islands, a small lighthouse on a rocky island, a little sailing ship drawn in the corner, a red X mark, soft crayon texture on cream paper",
+ "badge": "EAST BLUE",
+ "title": "동쪽 바다 항로 점검",
+ "title2": "EB-06 프리미엄 반다이 12/21 마감",
+ "eyes": "one eye squinting shut and the other wide open peering, focused determined look",
+ "style_refs": [
+  "_character/style/magazine-1.png"
+ ],
+ "prompt": "Gyomyo POSE: standing on top of a small wooden treasure chest, peering through a long brass spyglass held up to one eye with both front paws, leaning forward slightly, a tiny paper sailor hat on the head, tail raised high like a flag. A small messy pile of navy blue card backs with a yellow paw print and stars near Gyomyo. Title line 1 black, line 2 red.",
+ "n": 1,
+ "quality": "high",
+ "regenerate": false,
+ "tpos": "in the upper-left area, left-aligned, taking about 68% of the width",
+ "cpos": "in the bottom-right corner, small",
+ "empty": "the middle and left of the lower half of the image (from 48% to 100% height)"
+}

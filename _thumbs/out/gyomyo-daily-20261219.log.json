@@ -1,0 +1,27 @@
+{
+ "model": "gpt-image-2",
+ "prompt": "Gyomyo POSE: standing on top of a small wooden treasure chest, peering through a long brass spyglass held up to one eye with both front paws, leaning forward slightly, a tiny paper sailor hat on the head, tail raised high like a flag. A small messy pile of navy blue card backs with a yellow paw print and stars near Gyomyo. Title line 1 black, line 2 red.",
+ "refs": [
+  "_character/gyomyo/front.png",
+  "_character/gyomyo/turnaround.png",
+  "_character/style/magazine-1.png"
+ ],
+ "outputs": [
+  "_thumbs/out/gyomyo-daily-20261219-1.png"
+ ],
+ "usage": {
+  "input_tokens": 3529,
+  "input_tokens_details": {
+   "image_tokens": 2816,
+   "text_tokens": 713
+  },
+  "output_tokens": 7024,
+  "output_tokens_details": {
+   "image_tokens": 7024,
+   "text_tokens": 0
+  },
+  "total_tokens": 10553
+ },
+ "est_cost_usd": 0.2368,
+ "created": "2026-12-18 23:05:09"
+}

@@ -1,0 +1,19 @@
+{
+ "character": "gyomyo",
+ "mode": "concept",
+ "concept": "a crayon TV NEWS BROADCAST screen design: the whole background is a hand-drawn TV news studio frame with a red 'LIVE' box in the upper-left corner, a navy blue news desk along the bottom, a big wall screen behind showing a crayon night city skyline with a crescent moon, a scrolling ticker bar across the very bottom edge in red and white, a small round wall clock showing almost midnight, soft crayon texture on cream paper",
+ "badge": "LIVE",
+ "title": "일요일 밤 마감 속보",
+ "title2": "오늘 밤 닫히는 추첨 + 코리안리그 결승",
+ "eyes": "wide open serious eyes with slightly raised eyebrows, professional news anchor look",
+ "style_refs": [
+  "_character/style/magazine-1.png"
+ ],
+ "prompt": "Gyomyo POSE: sitting upright behind a small news desk like a TV news anchor, wearing a tiny red necktie and a little earpiece, holding a neat stack of papers upright on the desk with one front paw while the other front paw is raised and pointing sideways toward the wall screen, mouth open mid-sentence. A small messy pile of navy blue card backs with a yellow paw print and stars near Gyomyo. Title line 1 black, line 2 red.",
+ "n": 1,
+ "quality": "high",
+ "regenerate": false,
+ "tpos": "in the upper-left area, left-aligned, taking about 68% of the width",
+ "cpos": "in the bottom-right corner, small",
+ "empty": "the middle and left of the lower half of the image (from 48% to 100% height)"
+}

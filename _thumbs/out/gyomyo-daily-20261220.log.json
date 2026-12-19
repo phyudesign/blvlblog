@@ -1,0 +1,27 @@
+{
+ "model": "gpt-image-2",
+ "prompt": "Gyomyo POSE: sitting upright behind a small news desk like a TV news anchor, wearing a tiny red necktie and a little earpiece, holding a neat stack of papers upright on the desk with one front paw while the other front paw is raised and pointing sideways toward the wall screen, mouth open mid-sentence. A small messy pile of navy blue card backs with a yellow paw print and stars near Gyomyo. Title line 1 black, line 2 red.",
+ "refs": [
+  "_character/gyomyo/front.png",
+  "_character/gyomyo/turnaround.png",
+  "_character/style/magazine-1.png"
+ ],
+ "outputs": [
+  "_thumbs/out/gyomyo-daily-20261220-1.png"
+ ],
+ "usage": {
+  "input_tokens": 3552,
+  "input_tokens_details": {
+   "image_tokens": 2816,
+   "text_tokens": 736
+  },
+  "output_tokens": 7024,
+  "output_tokens_details": {
+   "image_tokens": 7024,
+   "text_tokens": 0
+  },
+  "total_tokens": 10576
+ },
+ "est_cost_usd": 0.2369,
+ "created": "2026-12-19 23:04:31"
+}

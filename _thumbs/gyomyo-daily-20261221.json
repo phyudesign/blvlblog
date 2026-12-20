@@ -1,0 +1,19 @@
+{
+ "character": "gyomyo",
+ "mode": "concept",
+ "concept": "a crayon AIRPORT DEPARTURE BOARD design: the whole background is a hand-drawn black split-flap departure board filling the upper half with rows of yellow flap letters (destinations and times drawn as simple abstract blocks, no readable words), a small orange 'DEPARTURES' sign with an airplane icon at the top-left corner, below it a cream airport floor with a sunny window strip showing a crayon airplane taking off and soft clouds, soft crayon texture on cream paper",
+ "badge": "DEPARTURES",
+ "title": "6월 26일 출발 확정",
+ "title2": "나루토카드 발매일 + 이번 주 마감",
+ "eyes": "bright excited sparkling eyes with a big open smile",
+ "style_refs": [
+  "_character/style/magazine-1.png"
+ ],
+ "prompt": "Gyomyo POSE: walking briskly forward pulling a small red rolling suitcase by its handle with one front paw, the other front paw holding a paper boarding pass high above its head like showing it off, one hind leg lifted mid-step, a tiny travel neck pillow around its neck, ears perked forward. A small messy pile of navy blue card backs with a yellow paw print and stars near Gyomyo. Title line 1 black, line 2 red.",
+ "n": 1,
+ "quality": "high",
+ "regenerate": false,
+ "tpos": "in the upper-left area over the departure board, left-aligned, taking about 68% of the width",
+ "cpos": "in the bottom-right corner, small",
+ "empty": "the middle and left of the lower half of the image (from 48% to 100% height)"
+}

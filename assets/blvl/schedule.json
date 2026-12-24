@@ -1,0 +1,22 @@
+{
+  "updatedAt": "2026-12-25",
+  "items": [
+    {"id": "kr-m7", "kind": "release", "region": "KR", "date": "2026-12-23", "title": "MEGA 확장팩 「파동시커」", "sure": true, "from": "포켓몬 카드 게임 한국", "url": "https://pokemoncard.co.kr/card/1004"},
+    {"id": "en-day27", "kind": "release", "region": "EN", "date": "2027-01-29", "title": "Pokémon Day 2027 Collection", "sure": true, "from": "포켓몬 공식 사이트", "url": "https://press.pokemon.com/en/Items/Schedule/Pokemon-Trading-Card-Game?types=3"},
+    {"id": "en-flowing", "kind": "release", "region": "EN", "date": "2027-02-06", "title": "Mega Evolution—Flowing Fists (파동시커 영문판)", "sure": true, "from": "포켓몬 공식 발표", "url": "https://www.pokemon.com/us/news/the-pokemon-tcg-mega-evolution-flowing-fists-expansion-arrives-february-6-2027"},
+    {"id": "jp-parade", "kind": "release", "region": "JP", "date": "2027-02-19", "title": "하이클래스팩 MEGA×MEGA 퍼레이드", "sure": false, "from": "공식 발표 전 정보", "url": "https://gamebase.jp/pokeka/53392/"},
+    {"id": "jp-attack", "kind": "release", "region": "JP", "date": "2027-03-19", "title": "메가 어택 스페셜 세트", "sure": false, "from": "공식 발표 전 정보", "url": "https://gamebase.jp/pokeka/53392/"},
+    {"id": "jp-aurora", "kind": "release", "region": "JP", "date": "2027-05-21", "title": "이나즈마의 충격 · 마그마의 고동 · 오로라의 파문", "sure": false, "from": "공식 발표 전 정보", "url": "https://gamebase.jp/pokeka/53392/"},
+    {"id": "kr-m7-tour", "kind": "event", "region": "KR", "date": "2027-01-01", "end": "2027-01-03", "open": "2026-12-28T18:00", "title": "「파동시커」 발매 기념 토너먼트", "place": "포켓몬 카드샵", "sure": true, "from": "포켓몬 코리아", "url": "https://www.pokemonkorea.co.kr/M7_tournament", "apply": "https://pokemon-reservation.co.kr/home/selectReservStatusList.do"},
+    {"id": "kr-ptm27", "kind": "event", "region": "KR", "date": "2027-01-23", "end": "2027-01-24", "title": "Pokémon Team Masters 2027", "place": "서울 킨텍스 제1전시장", "sure": true, "from": "포켓몬 코리아", "url": "https://www.pokemonkorea.co.kr/news/2/21301"},
+    {"id": "jp-cl-miyagi", "kind": "event", "region": "JP", "date": "2027-02-12", "end": "2027-02-14", "title": "챔피언스리그 2027 미야기", "place": "유메메세 미야기", "sure": true, "from": "포켓몬 카드 게임 일본", "url": "https://www.pokemon-card.com/info/005562.html"},
+    {"id": "jp-cl-osaka", "kind": "event", "region": "JP", "date": "2027-04-02", "end": "2027-04-04", "title": "챔피언스리그 2027 오사카", "place": "인텍스 오사카", "sure": true, "from": "포켓몬 카드 게임 일본", "url": "https://www.pokemon-card.com/info/005562.html"},
+    {"id": "jp-cl-aichi", "kind": "event", "region": "JP", "date": "2027-05-07", "end": "2027-05-09", "title": "챔피언스리그 2027 아이치", "place": "Aichi Sky Expo", "sure": true, "from": "포켓몬 카드 게임 일본", "url": "https://www.pokemon-card.com/info/005562.html"},
+    {"id": "lot-aeon-storm", "kind": "lottery", "region": "JP", "date": "2026-12-25", "time": "23:59", "title": "스톰에메랄다 60팩 세트", "place": "이온스타일 온라인", "sure": true, "from": "포케카 나비", "url": "https://aeonretail.com/Page/k-lottery_oneitem_02.aspx"},
+    {"id": "lot-fuku-30", "kind": "lottery", "region": "JP", "date": "2026-12-27", "time": "23:59", "title": "30th CELEBRATION 박스", "place": "후쿠후쿠 트레카", "sure": true, "from": "포케카 나비", "url": "https://pokemon.fukufukutoreka.com/lottery/36"},
+    {"id": "lot-dmm-30", "kind": "lottery", "region": "JP", "date": "2026-12-29", "time": "23:59", "title": "30th CELEBRATION 박스", "place": "DMM 마이카", "sure": true, "from": "포케카 나비", "url": "https://myca.dmm.com/campaign/30th-celebration-box-ekyc"},
+    {"id": "lot-full-30", "kind": "lottery", "region": "JP", "date": "2027-01-03", "time": "11:59", "title": "30th CELEBRATION 박스", "place": "풀콤프 요코하마점", "sure": true, "from": "포케카 나비", "url": "https://livepocket.jp/e/h_s-u"},
+    {"id": "lot-gangi-lost", "kind": "lottery", "region": "JP", "date": "2027-01-05", "time": "23:59", "title": "로스트어비스", "place": "간기 하비숍", "sure": true, "from": "포케카 나비", "url": "https://www.gangi.co.jp/blog/drawsale-736"},
+    {"id": "lot-boss", "kind": "lottery", "region": "JP", "date": "2027-01-31", "time": "23:59", "title": "포켓몬 보스 점퍼 (영수증 응모)", "place": "산토리", "sure": true, "from": "포케카 나비", "url": "https://mobile.suntory.co.jp/cpn/softdrink/boss/20260428/"}
+  ]
+}

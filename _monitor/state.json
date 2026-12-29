@@ -569,6 +569,18 @@
  },
  "events": [
   {
+   "at": "12/30 07:46",
+   "ts": "2026-12-30 07:46:40",
+   "shop_kr": "이온 도호쿠 온라인(매장 수령)",
+   "title": "30th CELEBRATION BOX 선착순 판매·이온 카드 회원·iAEON ID당 1개·1/16~1/29 도호쿠 6현 매장 수령 (1/1 10:00~1/29 23:59)",
+   "status": "new",
+   "url": "https://ec.aeontohoku.net/marugoto/pokemon_30thbox/eventtop?eid=0316",
+   "price": "",
+   "img": "",
+   "asin": "",
+   "local": true
+  },
+  {
    "at": "12/29 07:47",
    "ts": "2026-12-29 07:47:20",
    "shop_kr": "원더구·신세이도(매장)",

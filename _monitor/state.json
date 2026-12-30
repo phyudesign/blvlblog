@@ -569,6 +569,17 @@
  },
  "events": [
   {
+   "at": "12/30 10:30",
+   "ts": "2026-12-30 10:30:35",
+   "shop_kr": "포켓몬카드 공식",
+   "title": "포켓몬 카드 게임 주변 상품「MORNING SUN」시리즈 발매!",
+   "status": "krnews",
+   "url": "https://pokemoncard.co.kr/card/1016",
+   "price": "",
+   "img": "https://pokemoncard.co.kr/s3.php?key=home%2Fdata%2Fdata1_www%2F2026%2F12%2F2026-12-29_18-41-01-63fcd61277616ade.png",
+   "asin": ""
+  },
+  {
    "at": "12/30 07:46",
    "ts": "2026-12-30 07:46:40",
    "shop_kr": "이온 도호쿠 온라인(매장 수령)",
@@ -1646,6 +1657,9 @@
   }
  },
  "anews": [
+  "45993760b775",
+  "7899a1c11401",
+  "55c040cb0be1",
   "6591130f984a",
   "1592b28524ac",
   "b2509ff1f329",
@@ -1770,7 +1784,7 @@
    "name": "포켓몬카드 확장팩 파동시커 BOX",
    "price": "6,006엔",
    "first": "2026-10-31",
-   "last": "2026-12-25",
+   "last": "2026-12-30",
    "src": "blvl 확인",
    "srcurl": "",
    "ord": 0
@@ -1779,7 +1793,7 @@
    "name": "포켓몬카드 30th CELEBRATION BOX",
    "price": "7,216엔",
    "first": "2026-10-31",
-   "last": "2026-12-25",
+   "last": "2026-12-30",
    "src": "blvl 확인",
    "srcurl": "",
    "ord": 1
@@ -1788,7 +1802,7 @@
    "name": "포켓몬카드 30th 스타팅 세트",
    "price": "1,200엔",
    "first": "2026-10-31",
-   "last": "2026-12-25",
+   "last": "2026-12-30",
    "src": "blvl 확인",
    "srcurl": "",
    "ord": 2
@@ -1797,7 +1811,7 @@
    "name": "포켓몬카드 에브이·블래키 덱 세트",
    "price": "6,201엔",
    "first": "2026-10-31",
-   "last": "2026-12-25",
+   "last": "2026-12-30",
    "src": "blvl 확인",
    "srcurl": "",
    "ord": 3
@@ -1806,7 +1820,7 @@
    "name": "포켓몬카드 스톰 에메랄드 BOX",
    "price": "6,006엔",
    "first": "2026-10-31",
-   "last": "2026-12-25",
+   "last": "2026-12-30",
    "src": "blvl 확인",
    "srcurl": "",
    "ord": 4
@@ -1815,7 +1829,7 @@
    "name": "포켓몬카드 메가드림EX BOX",
    "price": "5,500엔",
    "first": "2026-10-31",
-   "last": "2026-12-25",
+   "last": "2026-12-30",
    "src": "blvl 확인",
    "srcurl": "",
    "ord": 5
@@ -1824,7 +1838,7 @@
    "name": "포켓몬카드 니힐제로 BOX",
    "price": "5,412엔",
    "first": "2026-10-31",
-   "last": "2026-12-25",
+   "last": "2026-12-30",
    "src": "blvl 확인",
    "srcurl": "",
    "ord": 6
@@ -1833,7 +1847,7 @@
    "name": "포켓몬카드 인페르노X BOX",
    "price": "5,412엔",
    "first": "2026-10-31",
-   "last": "2026-12-25",
+   "last": "2026-12-30",
    "src": "blvl 확인",
    "srcurl": "",
    "ord": 7
@@ -1842,7 +1856,7 @@
    "name": "포켓몬카드 메가브레이브 BOX",
    "price": "5,412엔",
    "first": "2026-10-31",
-   "last": "2026-12-25",
+   "last": "2026-12-30",
    "src": "blvl 확인",
    "srcurl": "",
    "ord": 8
@@ -1851,7 +1865,7 @@
    "name": "포켓몬카드 메가심포니아 BOX",
    "price": "5,412엔",
    "first": "2026-10-31",
-   "last": "2026-12-25",
+   "last": "2026-12-30",
    "src": "blvl 확인",
    "srcurl": "",
    "ord": 9
@@ -1878,7 +1892,7 @@
    "name": "カードセット キモリ・アチャモ・ミズゴロウ",
    "price": "1,200엔",
    "first": "2026-10-31",
-   "last": "2026-12-25",
+   "last": "2026-12-30",
    "src": "전격온라인",
    "srcurl": "https://dengekionline.com/article/202608/83452",
    "ord": 112
@@ -1887,7 +1901,7 @@
    "name": "カードセット ツタージャ・ポカブ・ミジュマル",
    "price": "1,200엔",
    "first": "2026-10-31",
-   "last": "2026-12-25",
+   "last": "2026-12-30",
    "src": "전격온라인",
    "srcurl": "https://dengekionline.com/article/202608/83452",
    "ord": 113
@@ -1896,7 +1910,7 @@
    "name": "カードセット ハリマロン・フォッコ・ケロマツ",
    "price": "1,200엔",
    "first": "2026-10-31",
-   "last": "2026-12-25",
+   "last": "2026-12-30",
    "src": "전격온라인",
    "srcurl": "https://dengekionline.com/article/202608/83452",
    "ord": 114
@@ -1905,7 +1919,7 @@
    "name": "カードセット モクロー・ニャビー・アシマリ",
    "price": "1,200엔",
    "first": "2026-10-31",
-   "last": "2026-12-25",
+   "last": "2026-12-30",
    "src": "전격온라인",
    "srcurl": "https://dengekionline.com/article/202608/83452",
    "ord": 115
@@ -1914,7 +1928,7 @@
    "name": "カードセット サルノリ・ヒバニー・メッソン",
    "price": "1,200엔",
    "first": "2026-10-31",
-   "last": "2026-12-25",
+   "last": "2026-12-30",
    "src": "전격온라인",
    "srcurl": "https://dengekionline.com/article/202608/83452",
    "ord": 116
@@ -1923,7 +1937,7 @@
    "name": "カードセット ニャオハ・ホゲータ・クワッス",
    "price": "1,200엔",
    "first": "2026-10-31",
-   "last": "2026-12-25",
+   "last": "2026-12-30",
    "src": "전격온라인",
    "srcurl": "https://dengekionline.com/article/202608/83452",
    "ord": 117
@@ -1932,7 +1946,7 @@
    "name": "ポケモンカードゲーム MEGA 拡張パック アビスアイ BOX",
    "price": "6,006엔",
    "first": "2026-10-31",
-   "last": "2026-12-25",
+   "last": "2026-12-30",
    "src": "전격온라인",
    "srcurl": "https://dengekionline.com/article/202608/83452",
    "ord": 118
@@ -1941,7 +1955,7 @@
    "name": "ポケモンカードゲーム MEGA 拡張パック ニンジャスピナー BOX",
    "price": "5,412엔",
    "first": "2026-10-31",
-   "last": "2026-12-25",
+   "last": "2026-12-30",
    "src": "전격온라인",
    "srcurl": "https://dengekionline.com/article/202608/83452",
    "ord": 119
@@ -1950,7 +1964,7 @@
    "name": "ポケモンカードゲーム MEGA スタートデッキ100 バトルコレクション",
    "price": "891엔",
    "first": "2026-10-31",
-   "last": "2026-12-25",
+   "last": "2026-12-30",
    "src": "전격온라인",
    "srcurl": "https://dengekionline.com/article/202608/83452",
    "ord": 120
@@ -1990,15 +2004,6 @@
    "img": "https://pokemonkorea.co.kr/s3.php?key=home%2Fdata%2Fdata1_www%2Fnewdata%2F2026%2F10%2F2026-10-16_09-51-11-86092-1792111871.png",
    "img_try": 2
   },
-  "https://pokemonkorea.co.kr/news/2/21264": {
-   "title": "「30th CELEBRATION FUTURISTIC BOX」 추첨 응모 일정 안내",
-   "src": "포켓몬코리아",
-   "first": "2026-11-02",
-   "posted": "2026-10-14",
-   "last": "2026-11-13",
-   "img": "https://pokemonkorea.co.kr/s3.php?key=home%2Fdata%2Fdata1_www%2Fnewdata%2F2026%2F09%2F2026-09-23_13-17-14-79520-1790137034.png",
-   "img_try": 2
-  },
   "https://pokemoncard.co.kr/card/976": {
    "title": "포켓몬 카드 게임 주변 상품 「Spooky Flame」발매!",
    "src": "포켓몬카드 공식",
@@ -2006,14 +2011,6 @@
    "posted": "2026-10-23",
    "last": "2026-12-04",
    "img": "https://pokemoncard.co.kr/s3.php?key=home%2Fdata%2Fdata1_www%2F2026%2F10%2F2026-10-16_16-48-59-96868-1792136939.png"
-  },
-  "https://pokemoncard.co.kr/card/966": {
-   "title": "MEGA 스타터세트 ex 3종 9월 발매!",
-   "src": "포켓몬카드 공식",
-   "first": "2026-11-02",
-   "posted": "2026-09-23",
-   "last": "2026-11-14",
-   "img": "https://pokemoncard.co.kr/s3.php?key=home%2Fdata%2Fdata1_www%2F2026%2F09%2F2026-09-23_17-09-20-50627-1790150960.png"
   },
   "https://pokemoncard.co.kr/card/988": {
    "title": "포켓몬 카드 게임 아크릴 카드 홀더 세트 「개굴닌자」「님피아」발매!",
@@ -2040,7 +2037,7 @@
    "src": "포켓몬카드 공식",
    "first": "2026-12-05",
    "posted": "2026-12-04",
-   "last": "2026-12-25",
+   "last": "2026-12-30",
    "img_try": 1,
    "img": "https://pokemoncard.co.kr/s3.php?key=home%2Fdata%2Fdata1_www%2F2026%2F12%2F2026-12-04_17-54-49-d0db2eed4e6edcf5.png"
   },
@@ -2049,9 +2046,18 @@
    "src": "포켓몬카드 공식",
    "first": "2026-12-05",
    "posted": "2026-12-04",
-   "last": "2026-12-25",
+   "last": "2026-12-30",
    "img_try": 1,
    "img": "https://pokemoncard.co.kr/s3.php?key=home%2Fdata%2Fdata1_www%2F2026%2F12%2F2026-12-04_16-33-44-94bb30e9e515f94b.png"
+  },
+  "https://pokemoncard.co.kr/card/1016": {
+   "title": "포켓몬 카드 게임 주변 상품「MORNING SUN」시리즈 발매!",
+   "src": "포켓몬카드 공식",
+   "first": "2026-12-30",
+   "posted": "2026-12-30",
+   "last": "2026-12-30",
+   "img_try": 1,
+   "img": "https://pokemoncard.co.kr/s3.php?key=home%2Fdata%2Fdata1_www%2F2026%2F12%2F2026-12-29_18-41-01-63fcd61277616ade.png"
   }
  },
  "alert_bg_last": "lottery-b",

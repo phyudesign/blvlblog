@@ -569,6 +569,30 @@
  },
  "events": [
   {
+   "at": "01/02 07:51",
+   "ts": "2027-01-02 07:51:37",
+   "status": "new",
+   "price": "",
+   "img": "",
+   "asin": "",
+   "local": true,
+   "shop_kr": "DMM 마이카",
+   "title": "30th CELEBRATION BOX 새해 WEB 추첨·DMM 마이카 회원·당첨 발표 1/8~ (1/1 12:00~1/7 23:59)",
+   "url": "https://nyuka-now.com/archives/2459"
+  },
+  {
+   "at": "01/02 07:51",
+   "ts": "2027-01-02 07:51:37",
+   "status": "new",
+   "price": "",
+   "img": "",
+   "asin": "",
+   "local": true,
+   "shop_kr": "하레루야2 통판",
+   "title": "파동시커 BOX WEB 추첨·6,000엔+배송비·1인 1BOX·LINE 회원·라이브포켓 계정 필요·발표 1/12 (1/1 15:00~1/6 15:00)",
+   "url": "https://nyuka-now.com/archives/2459"
+  },
+  {
    "at": "01/01 07:46",
    "ts": "2027-01-01 07:46:51",
    "shop_kr": "원피스 무기와라 스토어 구마모토점(매장 수령)",
